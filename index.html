@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky Media Agency - Convierte tu negocio en una marca que vende</title>
+    <meta name="description" content="Agencia de contenido estratégico para Instagram y TikTok. Transformamos negocios locales en marcas que venden.">
+    <meta property="og:title" content="Sky Media Agency - Convierte tu negocio en una marca que vende">
+    <meta property="og:description" content="Agencia de contenido estratégico para Instagram y TikTok">
+    <meta property="og:type" content="website">
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <span class="logo-symbol">✦</span>
+                <span class="logo-text">Sky Media</span>
+            </div>
+            <button class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Inicio</a></li>
+                <li><a href="#problema" class="nav-link">Problema</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#proceso" class="nav-link">Proceso</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                <li><a href="https://wa.me/34644941775?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Sky%20Media%20Agency" class="nav-cta" target="_blank">WhatsApp</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text fade-in-up">
+                <p class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Agencia de Contenido Estratégico
+                </p>
+                <h1 class="hero-title">
+                    Convierte tu negocio en una<br>
+                    <span class="gradient-text">marca que vende</span>
+                </h1>
+                <p class="hero-description">
+                    Contenido estratégico para Instagram y TikTok. Transformamos negocios locales en marcas con presencia digital real que generan clientes.
+                </p>
+                
+                <div class="hero-ctas">
+                    <a href="https://wa.me/34644941775?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Sky%20Media%20Agency" class="btn btn-primary" target="_blank">
+                        💬 Contacta por WhatsApp
+                    </a>
+                    <a href="#formulario" class="btn btn-secondary">
+                        📝 Solicita una propuesta
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image fade-in-left">
+                <div class="logo-3d">
+                    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Logo 3D generado con gradientes -->
+                        <defs>
+                            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#FF6B4A;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#FF1A47;stop-opacity:1" />
+                            </linearGradient>
+                            <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#FFB84D;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#FF6B4A;stop-opacity:1" />
+                            </linearGradient>
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        
+                        <!-- Sombra 3D -->
+                        <g opacity="0.3">
+                            <circle cx="105" cy="105" r="75" fill="#000"/>
+                        </g>
+                        
+                        <!-- Círculo base con efecto 3D -->
+                        <circle cx="100" cy="100" r="70" fill="url(#grad1)" filter="url(#glow)"/>
+                        
+                        <!-- Estrella central -->
+                        <g transform="translate(100, 100)">
+                            <polygon points="0,-40 10,-15 35,-15 15,5 25,30 0,10 -25,30 -15,5 -35,-15 -10,-15" fill="white" opacity="0.95"/>
+                        </g>
+                        
+                        <!-- Anillo exterior -->
+                        <circle cx="100" cy="100" r="70" fill="none" stroke="url(#grad2)" stroke-width="2" opacity="0.7"/>
+                        
+                        <!-- Detalles -->
+                        <g opacity="0.3">
+                            <circle cx="50" cy="50" r="8" fill="white"/>
+                            <circle cx="150" cy="150" r="8" fill="white"/>
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span>Desplázate para más</span>
+            <div class="scroll-dot"></div>
+        </div>
+    </section>
+
+    <!-- PROBLEMA SECTION -->
+    <section id="problema" class="problema">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>El Desafío</h2>
+                <p>¿Tu negocio local está en Instagram pero sin resultados?</p>
+            </div>
+            
+            <div class="problema-grid">
+                <div class="problema-card fade-in-up" style="animation-delay: 0s">
+                    <div class="card-icon">📵</div>
+                    <h3>Sin Estrategia</h3>
+                    <p>Publicaciones sin dirección. Contenido random que no atrae a tu cliente ideal.</p>
+                </div>
+                
+                <div class="problema-card fade-in-up" style="animation-delay: 0.1s">
+                    <div class="card-icon">📉</div>
+                    <h3>Sin Crecimiento</h3>
+                    <p>Estancado en followers. El alcance no crece y el engagement muere.</p>
+                </div>
+                
+                <div class="problema-card fade-in-up" style="animation-delay: 0.2s">
+                    <div class="card-icon">🎯</div>
+                    <h3>Sin Conversión</h3>
+                    <p>Tráfico a redes pero cero clientes. No conviertes seguidores en ventas.</p>
+                </div>
+                
+                <div class="problema-card fade-in-up" style="animation-delay: 0.3s">
+                    <div class="card-icon">💰</div>
+                    <h3>Presupuesto Perdido</h3>
+                    <p>Dinero invertido en anuncios sin ROI. Gastos sin retorno real.</p>
+                </div>
+            </div>
+            
+            <div class="problema-cta">
+                <p>✦ Pero esto tiene solución ✦</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS SECTION -->
+    <section id="servicios" class="servicios">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Nuestros Servicios</h2>
+                <p>6 pilares estratégicos para transformar tu negocio</p>
+            </div>
+            
+            <div class="servicios-grid">
+                <div class="servicio-card fade-in-up" style="animation-delay: 0s">
+                    <div class="servicio-icon">📊</div>
+                    <h3>1. Análisis</h3>
+                    <p>Auditamos tu cuenta actual. Identificamos qué funciona y qué necesita cambiar.</p>
+                </div>
+                
+                <div class="servicio-card fade-in-up" style="animation-delay: 0.1s">
+                    <div class="servicio-icon">✍️</div>
+                    <h3>2. Scripts</h3>
+                    <p>Creamos guiones estratégicos. Cada vídeo diseñado para generar engagement y convertir.</p>
+                </div>
+                
+                <div class="servicio-card fade-in-up" style="animation-delay: 0.2s">
+                    <div class="servicio-icon">🎥</div>
+                    <h3>3. Grabación</h3>
+                    <p>Producción profesional. Vídeos de calidad que reflejan la esencia de tu marca.</p>
+                </div>
+                
+                <div class="servicio-card fade-in-up" style="animation-delay: 0.3s">
+                    <div class="servicio-icon">🎬</div>
+                    <h3>4. Edición</h3>
+                    <p>Edición cinématica. Efectos, transiciones y color grading que cautivan.</p>
+                </div>
+                
+                <div class="servicio-card fade-in-up" style="animation-delay: 0.4s">
+                    <div class="servicio-icon">📝</div>
+                    <h3>5. Captions</h3>
+                    <p>Textos persuasivos. Copy que convierte espectadores en clientes.</p>
+                </div>
+                
+                <div class="servicio-card fade-in-up" style="animation-delay: 0.5s">
+                    <div class="servicio-icon">🎨</div>
+                    <h3>6. Portadas</h3>
+                    <p>Diseño premium. Covers que paran el scroll y generan clicks.</p>
+                </div>
+            </div>
+            
+            <div class="plataformas">
+                <p>Optimizado para</p>
+                <div class="plataformas-items">
+                    <div class="plataforma-item">
+                        <span>📱 Instagram</span>
+                    </div>
+                    <div class="plataforma-item">
+                        <span>🎵 TikTok</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESO SECTION -->
+    <section id="proceso" class="proceso">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Nuestro Proceso</h2>
+                <p>Cómo transformamos tu negocio en 4 pasos</p>
+            </div>
+            
+            <div class="proceso-timeline">
+                <div class="paso fade-in-up" style="animation-delay: 0s">
+                    <div class="paso-numero">1</div>
+                    <div class="paso-content">
+                        <h3>Diagnosis</h3>
+                        <p>Analizamos tu negocio, competencia y público objetivo. Entendemos tu visión.</p>
+                    </div>
+                </div>
+                
+                <div class="paso-flecha">→</div>
+                
+                <div class="paso fade-in-up" style="animation-delay: 0.15s">
+                    <div class="paso-numero">2</div>
+                    <div class="paso-content">
+                        <h3>Estrategia</h3>
+                        <p>Diseñamos el plan de contenido. Pillar estratégico, calendario editorial, KPIs.</p>
+                    </div>
+                </div>
+                
+                <div class="paso-flecha">→</div>
+                
+                <div class="paso fade-in-up" style="animation-delay: 0.3s">
+                    <div class="paso-numero">3</div>
+                    <div class="paso-content">
+                        <h3>Producción</h3>
+                        <p>Creamos y editamos contenido premium. Listos para publicar en tus redes.</p>
+                    </div>
+                </div>
+                
+                <div class="paso-flecha">→</div>
+                
+                <div class="paso fade-in-up" style="animation-delay: 0.45s">
+                    <div class="paso-numero">4</div>
+                    <div class="paso-content">
+                        <h3>Resultados</h3>
+                        <p>Medimos todo. Optimizamos. Tu negocio crece con datos reales.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO SECTION -->
+    <section id="contacto" class="contacto">
+        <div class="contacto-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+        
+        <div class="section-container">
+            <div class="contacto-content">
+                <h2 class="contacto-title">
+                    ¿Listo para transformar<br>
+                    tu negocio?
+                </h2>
+                <p class="contacto-description">
+                    Desde mañana, tu marca puede estar en la mente de miles de personas. 
+                    Generando clientes reales.
+                </p>
+                
+                <div id="formulario" class="contacto-ctas">
+                    <a href="https://wa.me/34644941775?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Sky%20Media%20Agency" class="btn btn-primary btn-large" target="_blank">
+                        💬 Chatea con nosotros en WhatsApp
+                    </a>
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfV3_5_9pq3q1_5_5_5_5_5_5_5/viewform" class="btn btn-secondary btn-large" target="_blank">
+                        📋 Solicita una propuesta personalizada
+                    </a>
+                </div>
+                
+                <div class="contacto-info">
+                    <div class="info-item">
+                        <span class="info-label">WhatsApp</span>
+                        <a href="https://wa.me/34644941775" target="_blank">+34 644 941 775</a>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Instagram</span>
+                        <a href="https://instagram.com/skymediagencyy" target="_blank">@skymediagencyy</a>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">TikTok</span>
+                        <a href="https://tiktok.com/@skymediagencyy" target="_blank">@skymediagencyy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Sky Media Agency</h3>
+                    <p>Transformando negocios locales en marcas que venden.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="#hero">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#proceso">Proceso</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-socials">
+                    <h4>Síguenos</h4>
+                    <ul>
+                        <li><a href="https://instagram.com/skymediagencyy" target="_blank">Instagram</a></li>
+                        <li><a href="https://tiktok.com/@skymediagencyy" target="_blank">TikTok</a></li>
+                        <li><a href="https://wa.me/34644941775" target="_blank">WhatsApp</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sky Media Agency. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/34644941775?text=Hola%2C%20quiero%20saber%20m%C3%A1s%20sobre%20Sky%20Media%20Agency" class="floating-btn" target="_blank">
+        💬
+    </a>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/animations.js"></script>
+</body>
+</html>
